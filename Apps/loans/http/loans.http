@@ -1,0 +1,20 @@
+// loans.http
+@baseUrl = http://localhost:8000
+
+### Obtener todos los préstamos (ViewSet)
+GET {{baseUrl}}/api/viewset/loans/
+
+### Obtener préstamo por ID (GenericAPIView)
+GET {{baseUrl}}/api/generic/loans/1/
+
+### Crear un nuevo préstamo (APIView)
+POST {{baseUrl}}/api/apiview/loans/
+Content-Type: application/json
+
+{
+  "student": 1,
+  "book": 1,
+  "return_date": "2025-11-20",
+  "returned": false,
+  "status": "ACTIVE"
+}

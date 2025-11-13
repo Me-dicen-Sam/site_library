@@ -1,0 +1,20 @@
+// books.http - URLs CORREGIDAS
+@baseUrl = http://localhost:8000
+
+### Obtener todos los libros (ViewSet)
+GET {{baseUrl}}/api/viewset/books/
+
+### Obtener todas las categorías (ViewSet)
+GET {{baseUrl}}/api/viewset/books/categories/
+
+### Obtener todos los libros (GenericAPIView)
+GET {{baseUrl}}/api/generic/books/
+
+### Obtener libro por ID (GenericAPIView)
+GET {{baseUrl}}/api/generic/books/1/
+
+### Obtener todos los libros (APIView)
+GET {{baseUrl}}/api/apiview/books/
+
+### Obtener libro por ID (APIView)
+GET {{baseUrl}}/api/apiview/books/1/

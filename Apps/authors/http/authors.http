@@ -1,0 +1,43 @@
+// authors.http
+@baseUrl = http://localhost:8000
+
+### Obtener todos los autores
+GET {{baseUrl}}/api/authors/
+
+### Obtener autor por ID
+GET {{baseUrl}}/api/authors/1/
+
+### Crear un nuevo autor
+POST {{baseUrl}}/api/authors/
+Content-Type: application/json
+
+{
+  "name": "Isabel Allende",
+  "birth_date": "1942-08-02",
+  "nationality": "Chilena",
+  "biography": "Escritora chilena conocida por 'La casa de los espíritus'",
+  "status": "ACTIVE"
+}
+
+### Actualizar un autor completamente (PUT)
+PUT {{baseUrl}}/api/authors/1/
+Content-Type: application/json
+
+{
+  "name": "Gabriel García Márquez Actualizado",
+  "birth_date": "1927-03-06",
+  "nationality": "Colombiano",
+  "biography": "Ganador del premio nobel de literatura en 1982 - BIOGRAFÍA ACTUALIZADA",
+  "status": "ACTIVE"
+}
+
+### Eliminar un autor
+DELETE {{baseUrl}}/api/authors/2/
+
+### Actualizar solo algunos campos (PATCH)
+PATCH {{baseUrl}}/api/authors/1/
+Content-Type: application/json
+
+{
+  "status": "INACTIVE"
+}

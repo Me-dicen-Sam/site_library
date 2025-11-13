@@ -1,0 +1,34 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todas las editoriales (ViewSet) - ✅ FUNCIONA
+GET {{baseUrl}}/api/viewset/publishers/
+
+### Obtener editorial por ID (ViewSet) - ✅ AHORA SÍ FUNCIONA
+GET {{baseUrl}}/api/viewset/publishers/1/
+
+### Crear una nueva editorial (ViewSet) - ✅ FUNCIONA
+POST {{baseUrl}}/api/viewset/publishers/
+Content-Type: application/json
+
+{
+  "name": "Penguin Random House",
+  "address": "123 Literary Ave, New York", 
+  "phone": "+1-555-0123",
+  "email": "contact@penguin.com",
+  "status": "ACTIVE"
+}
+
+### Actualizar editorial (ViewSet) - ✅ AHORA SÍ FUNCIONA
+PUT {{baseUrl}}/api/viewset/publishers/1/
+Content-Type: application/json
+
+{
+  "name": "Penguin Random House Updated",
+  "address": "123 Literary Ave, New York",
+  "phone": "+1-555-0123", 
+  "email": "contact@penguin.com",
+  "status": "ACTIVE"
+}
+
+### Eliminar una editorial (ViewSet) - ✅ AHORA SÍ FUNCIONA
+DELETE {{baseUrl}}/api/viewset/publishers/1/

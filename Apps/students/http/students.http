@@ -1,0 +1,34 @@
+// students.http
+@baseUrl = http://localhost:8000
+
+### Obtener todos los estudiantes (ViewSet)
+GET {{baseUrl}}/api/viewset/students/
+
+### Obtener estudiante por ID (ViewSet)
+GET {{baseUrl}}/api/viewset/students/1/
+
+### Crear un nuevo estudiante (ViewSet)
+POST {{baseUrl}}/api/viewset/students/
+Content-Type: application/json
+
+{
+  "student_id": "20250001",
+  "name": "Ana García",
+  "last_name": "López",
+  "email": "ana.garcia@universidad.edu",
+  "phone": "3001234567",
+  "career": "Ingeniería de Sistemas",
+  "status": "ACTIVE"
+}
+
+### Obtener todos los estudiantes (GenericAPIView)
+GET {{baseUrl}}/api/generic/students/
+
+### Obtener estudiante por ID (GenericAPIView)
+GET {{baseUrl}}/api/generic/students/1/
+
+### Obtener todos los estudiantes (APIView)
+GET {{baseUrl}}/api/apiview/students/
+
+### Obtener estudiante por ID (APIView)
+GET {{baseUrl}}/api/apiview/students/1/
